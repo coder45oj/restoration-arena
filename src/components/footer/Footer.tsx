@@ -74,7 +74,7 @@ const Footer = () => {
           </p>
           <p>
             Address
-            <br /> <span>1069 East Main Street Stamford CT</span>
+            <br /> <span>9 Viaduct Road Stamford CT 06907</span>
           </p>
         </div>
       </div>
